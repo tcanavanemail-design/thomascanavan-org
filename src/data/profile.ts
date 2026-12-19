@@ -11,8 +11,8 @@ export const profile = {
   communityIntro: "Who I am, and the roles I hold in the community.",
   communityRoles: [
     "I serve as the Mid-County representative on the County-wide Recreation and Parks Advisory Board.",
-    "I serve as First Vice President of a local civic association and Chair of its Public Policy and Government Committee.",
-    "I founded a neighborhood community walk that introduces people to one another and to local organizations.",
+    "I serve as First Vice President of the Greater Olney Civic Association (GOCA) and Chair of its Public Policy and Government Committee.",
+    "I founded the Olney Community Walk, an initiative of GOCA, which introduces people to one another and to local organizations.",
     "I serve as a reserve officer with the Maryland Natural Resources Police.",
   ],
   meet: {
