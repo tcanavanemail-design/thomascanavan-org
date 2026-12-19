@@ -40,6 +40,14 @@ export function buildIcs(event: CalendarEvent): string {
     lines.push(`LOCATION:${escapeIcs(event.location)}`);
   }
 
+  if (event.description) {
+    lines.push(`DESCRIPTION:${escapeIcs(event.description)}`);
+  }
+
+  if (event.infoUrl) {
+    lines.push(`URL:${event.infoUrl}`);
+  }
+
   lines.push("END:VEVENT", "END:VCALENDAR", "");
   return lines.join("\r\n");
 }

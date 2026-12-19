@@ -17,13 +17,14 @@ export function Header() {
     <header className="site-header">
       <div className="wrap header-inner">
         <NavLink to="/" className="brand" onClick={() => setOpen(false)}>
-          <span className="brand-mark" aria-hidden="true">
-            TC
-          </span>
-          <span>
-            <strong>{profile.name}</strong>
-            <small>{profile.location}</small>
-          </span>
+          <img
+            className="brand-lantern"
+            src="/images/lantern-logo.png"
+            alt=""
+            width={376}
+            height={903}
+          />
+          <span className="brand-wordmark">{profile.name}</span>
         </NavLink>
         <button
           className="nav-toggle"

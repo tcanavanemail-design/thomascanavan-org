@@ -1,4 +1,4 @@
-import { bodyLabel, type Issue } from "../data/issues";
+import { bodyLabel, issueCode, type Issue } from "../data/issues";
 
 type IssueCardProps = {
   issue: Issue;
@@ -7,7 +7,10 @@ type IssueCardProps = {
 export function IssueCard({ issue }: IssueCardProps) {
   return (
     <article className="issue-card" id={issue.id}>
-      <p className="eyebrow">{bodyLabel(issue.bodyId)}</p>
+      <div className="dossier-meta">
+        <span className="meta-badge">{bodyLabel(issue.bodyId)}</span>
+        <span className="bill-code">{issueCode(issue.title)}</span>
+      </div>
       <h3>{issue.title}</h3>
       <p className="position">
         Position: <strong>{issue.position}</strong>

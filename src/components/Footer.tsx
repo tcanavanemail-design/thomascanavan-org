@@ -5,9 +5,16 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="wrap footer-inner">
-        <p>
-          {profile.name} · {profile.location}
-        </p>
+        <Link to="/" className="footer-brand">
+          <img
+            className="footer-lantern"
+            src="/images/lantern-logo.png"
+            alt=""
+            width={376}
+            height={903}
+          />
+          <span>{profile.name}</span>
+        </Link>
         <nav aria-label="Footer">
           {navItems.map((item) => (
             <Link key={item.to} to={item.to}>

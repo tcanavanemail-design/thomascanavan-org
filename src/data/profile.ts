@@ -1,7 +1,6 @@
 export const profile = {
   name: "Thomas Canavan",
-  location: "Olney, MD",
-  siteTitle: "Thomas Canavan | Olney, MD",
+  siteTitle: "Thomas Canavan",
   tagline: "What I'm working on in Montgomery County, and how you can get involved.",
   portrait: {
     src: "/images/thomas-canavan.jpg",
@@ -9,17 +8,18 @@ export const profile = {
     alt: "Thomas Canavan speaking with neighbors at a community gathering",
   },
   heroBio:
-    "Olney resident, civic volunteer, and Maryland Natural Resources Police reserve officer. I share the testimony I file as an individual and the public meetings where neighbors can take part.",
+    "Civic volunteer and Maryland Natural Resources Police reserve officer. I share the testimony I file as an individual and the public meetings where neighbors can take part.",
   communityHeading: "Here in the community",
   communityIntro: "Who I am, and the roles I hold in the community.",
   communityRoles: [
     "I serve as the Mid-County representative on the County-wide Recreation and Parks Advisory Board.",
-    "I am the First VP of the Greater Olney Civic Association and Chair of the Public Policy and Government Committee.",
-    "I founded the Olney Community Walk, a neighborhood gathering that introduces people to one another and to local organizations.",
+    "I serve as First Vice President of a local civic association and Chair of its Public Policy and Government Committee.",
+    "I founded a neighborhood community walk that introduces people to one another and to local organizations.",
     "I serve as a reserve officer with the Maryland Natural Resources Police.",
   ],
   meet: {
     heading: "Meet Thomas",
+    location: "Olney, MD",
     intro: "A brief introduction.",
     paragraphs: [
       "I was born in Washington, D.C., raised in Prince George's County, Maryland, and was the first in my family to go to college. Along the way, I've lived in cities across the country and spent nine months in the Czech Republic, experiences that gave me a lasting appreciation for how communities work and why local institutions are important.",
@@ -49,7 +49,7 @@ export const profile = {
   issuesIntro:
     "This page is a record of positions I've taken on the record as an individual, through written testimony or public comment.",
   calendarIntro:
-    "This is a list of public meetings and events where I plan to be and that any neighbor could attend.",
+    "This is a list of public meetings and events where I plan to be.",
   recentTestimonyIntro: "The positions I've taken on the record, with dates and links.",
 } as const;
 

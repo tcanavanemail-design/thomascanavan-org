@@ -200,3 +200,11 @@ export const homeTestimony = issues.filter((issue) => issue.featuredOnHome);
 export function bodyLabel(bodyId: LegislativeBodyId): string {
   return legislativeBodies.find((body) => body.id === bodyId)?.label ?? bodyId;
 }
+
+export function issueCode(title: string): string {
+  if (title.includes("LPPRP")) return "Draft 2027 LPPRP";
+  const match = title.match(
+    /^(Bill \d+-\d+|MC \d+-\d+|LMA [A-Z]-\d+|Resolution [\d-]+)/,
+  );
+  return match?.[1] ?? title.split(/\s[–-]\s/)[0]?.trim() ?? title;
+}
