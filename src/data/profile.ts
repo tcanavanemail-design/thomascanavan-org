@@ -52,7 +52,7 @@ export const profile = {
 } as const;
 
 export const navItems = [
-  { to: "/meet-thomas", label: "Meet Thomas" },
+  { to: "/about", label: "Meet Thomas" },
   { to: "/issues", label: "Issues" },
   { to: "/calendar", label: "Calendar" },
   { to: "/contact", label: "Contact" },

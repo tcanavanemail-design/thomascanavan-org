@@ -5,6 +5,11 @@
   publish = "dist"
 
 [[redirects]]
+  from = "/meet-thomas"
+  to = "/about"
+  status = 301
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
