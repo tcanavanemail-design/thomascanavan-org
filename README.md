@@ -25,7 +25,7 @@ Structured copy lives in:
 - `src/data/issues.ts`
 - `src/data/calendar.ts`
 
-Portrait and testimony PDFs are stored under `public/images/` and `public/testimony/`.
+Portrait, lantern logo, and testimony PDFs are stored under `public/images/` and `public/testimony/`. Favicon files live in `public/`.
 
 ## Forms
 

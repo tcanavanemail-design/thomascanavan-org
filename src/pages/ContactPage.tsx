@@ -6,7 +6,7 @@ export function ContactPage() {
     <section className="section">
       <div className="wrap contact-grid">
         <div>
-          <p className="eyebrow">{profile.location}</p>
+          <p className="eyebrow">Correspondence</p>
           <h1>{profile.contact.heading}</h1>
           <p className="lede">{profile.contact.intro}</p>
         </div>

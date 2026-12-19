@@ -4,9 +4,33 @@ export type CalendarEvent = {
   start: string;
   end: string;
   location?: string;
+  description?: string;
+  infoUrl?: string;
 };
 
 export const calendarEvents: CalendarEvent[] = [
+  {
+    id: "eccab-meeting-2027-01-06",
+    title: "East County Citizens Advisory Board (ECCAB) Meeting",
+    start: "2027-01-07T00:00:00Z",
+    end: "2027-01-07T02:00:00Z",
+    location:
+      "Eastern Montgomery Regional Services Center, 3300 Briggs Chaney Road, Silver Spring, MD 20904",
+    description:
+      "Monthly East County Citizens Advisory Board meeting. Open to the public with resident comment.",
+  },
+  {
+    id: "our-moment-montgomery-district-7-2027-01-10",
+    title:
+      'County Executive Community Workshop — Council District 7 ("Our Moment Montgomery")',
+    start: "2027-01-10T20:00:00Z",
+    end: "2027-01-10T23:00:00Z",
+    location: "Sherwood High School, 300 Olney Sandy Spring Road, Sandy Spring, MD",
+    description:
+      "District 7 community listening session hosted by the Office of the County Executive. Walk-ins welcome; registration opens soon.",
+    infoUrl:
+      "https://www.montgomerycountymd.gov/office-county-executive/our-moment-montgomery/community-engagement",
+  },
   {
     id: "cwrpab-staff-recognition-night",
     title: "CWRPAB Staff Recognition Night",
@@ -20,10 +44,38 @@ export const calendarEvents: CalendarEvent[] = [
     end: "2027-01-13T02:00:00Z",
   },
   {
+    id: "mcdot-safe-routes-einstein-2027-01-13",
+    title: "MCDOT Safe Routes to School Public Meeting (Albert Einstein HS Walkshed)",
+    start: "2027-01-14T00:00:00Z",
+    end: "2027-01-14T01:30:00Z",
+    location:
+      "Albert Einstein High School Cafeteria, 11135 Newport Mill Road, Kensington, MD",
+    description:
+      "Montgomery County Department of Transportation public meeting on pedestrian and sidewalk safety improvements. Written comments due Feb 12, 2027 at 6:00 PM.",
+    infoUrl:
+      "https://www.montgomerycountymd.gov/news/montgomery-county-host-person-public-meeting-safe-routes-school-safety-improvement-project-wednesday-jan-13-kensington",
+  },
+  {
     id: "damascus-main-street-kickoff",
     title: "Damascus Main Street Limited Master Plan Amendment Kick-Off Meeting",
     start: "2027-01-27T23:30:00Z",
     end: "2027-01-28T01:00:00Z",
+    location: "Damascus High School, 25921 Ridge Road, Damascus, MD",
+    description:
+      "Montgomery Planning kick-off meeting for the Damascus Main Street Limited Master Plan Amendment. Open to the public.",
+    infoUrl:
+      "https://montgomeryplanning.org/2026/12/montgomery-county-planning-board-and-planning-department-announce-january-2027-calendar-of-events/",
+  },
+  {
+    id: "womens-legislative-briefing-2027-01-30",
+    title: "47th Annual Women's Legislative Briefing",
+    start: "2027-01-30T16:30:00Z",
+    end: "2027-01-30T22:00:00Z",
+    location: "Universities at Shady Grove, 9630 Gudelsky Drive, Rockville, MD 20850",
+    description:
+      "Hosted by the Montgomery County Commission for Women. Registration opens at 11:30 AM; program begins at 12:30 PM. Tickets required (early bird $45 through Jan 22; $55 after).",
+    infoUrl:
+      "https://www.montgomerycountymd.gov/commission-women/2027-womens-legislative-briefing",
   },
   {
     id: "delegation-local-bill-hearing-2026-12-17",

@@ -21,9 +21,17 @@ function EventCard({ event }: { event: CalendarEvent }) {
         <p>{formatEventDate(event.start)}</p>
         <p>{formatEventTimeRange(event.start, event.end)}</p>
         {event.location ? <p>{event.location}</p> : null}
-        <button type="button" className="button button-secondary" onClick={() => downloadIcs(event)}>
-          Download .ics
-        </button>
+        {event.description ? <p className="event-description">{event.description}</p> : null}
+        <div className="event-actions">
+          <button type="button" className="button button-secondary" onClick={() => downloadIcs(event)}>
+            Download .ics
+          </button>
+          {event.infoUrl ? (
+            <a className="button button-secondary" href={event.infoUrl} target="_blank" rel="noreferrer">
+              Public info
+            </a>
+          ) : null}
+        </div>
       </div>
     </article>
   );

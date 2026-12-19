@@ -5,7 +5,7 @@ export function MeetThomasPage() {
     <section className="section">
       <div className="wrap meet-grid">
         <div>
-          <p className="eyebrow">{profile.location}</p>
+          <p className="eyebrow">{profile.meet.location}</p>
           <h1>{profile.meet.heading}</h1>
           <p className="lede">{profile.meet.intro}</p>
           {profile.meet.paragraphs.map((paragraph) => (
