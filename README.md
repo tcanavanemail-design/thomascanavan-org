@@ -24,6 +24,9 @@ Structured copy lives in:
 - `src/data/profile.ts`
 - `src/data/issues.ts`
 - `src/data/calendar.ts`
+- `src/data/seo.ts`
+
+`npm run build` writes route-specific HTML, Open Graph tags, JSON-LD, and `sitemap.xml` after the Vite build. Social share cards live in `public/og/`.
 
 Portrait, lantern logo, and testimony PDFs are stored under `public/images/` and `public/testimony/`. Favicon files live in `public/`.
 

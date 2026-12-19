@@ -15,7 +15,7 @@ export function HomePage() {
               <Link className="button" to="/issues">
                 View the public record
               </Link>
-              <Link className="button button-secondary" to="/meet-thomas">
+              <Link className="button button-secondary" to="/about">
                 Meet Thomas
               </Link>
             </div>

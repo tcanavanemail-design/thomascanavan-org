@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Layout } from "./components/Layout";
 import { CalendarPage } from "./pages/CalendarPage";
 import { ContactPage } from "./pages/ContactPage";
@@ -15,7 +15,8 @@ export default function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/issues" element={<IssuesPage />} />
           <Route path="/calendar" element={<CalendarPage />} />
-          <Route path="/meet-thomas" element={<MeetThomasPage />} />
+          <Route path="/about" element={<MeetThomasPage />} />
+          <Route path="/meet-thomas" element={<Navigate to="/about" replace />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
