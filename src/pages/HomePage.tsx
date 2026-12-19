@@ -11,7 +11,6 @@ export function HomePage() {
             <p className="eyebrow">Public record</p>
             <h1>{profile.name}</h1>
             <p className="lede">{profile.tagline}</p>
-            <p>{profile.heroBio}</p>
             <div className="hero-actions">
               <Link className="button" to="/issues">
                 View the public record

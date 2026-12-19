@@ -252,6 +252,10 @@ p {
   color: var(--slate);
 }
 
+.hero-copy .lede {
+  margin-bottom: 1.35rem;
+}
+
 .hero-actions,
 .issue-links,
 .filters {

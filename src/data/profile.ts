@@ -7,8 +7,6 @@ export const profile = {
     webp: "/images/thomas-canavan.webp",
     alt: "Thomas Canavan speaking with neighbors at a community gathering",
   },
-  heroBio:
-    "Civic volunteer and Maryland Natural Resources Police reserve officer. I share the testimony I file as an individual and the public meetings where neighbors can take part.",
   communityHeading: "Here in the community",
   communityIntro: "Who I am, and the roles I hold in the community.",
   communityRoles: [
